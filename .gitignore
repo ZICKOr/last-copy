@@ -1,0 +1,17 @@
+# Build outputs
+src/**/bin/
+src/**/obj/
+publish_out/
+
+# Local runtime data (user clipboard history & preferences)
+history.json
+history.json.tmp
+settings.json
+settings.json.tmp
+
+# IDE / OS files
+.vs/
+*.user
+*.suo
+Thumbs.db
+desktop.ini
